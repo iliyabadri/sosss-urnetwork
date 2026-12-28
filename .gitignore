@@ -1,0 +1,7 @@
+proxy/secrets.env
+proxy/root/opt/app/proxy/
+proxy/root/opt/app/connect/
+proxy/root/opt/app/glog/
+proxy/root/opt/app/userwireguard/
+proxy/root/opt/app/quic-go/
+proxy/root/opt/app/gvisor/

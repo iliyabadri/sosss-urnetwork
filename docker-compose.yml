@@ -1,0 +1,17 @@
+services:
+  proxy:
+    container_name: server-stack-urnetwork-proxy
+    build:
+      context: ./proxy/
+      dockerfile: Dockerfile
+    env_file:
+      - ./proxy/secrets.env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "--proxy", "socks5h://127.0.0.1:9999", "--proxy-user", "user:password", "-f", "https://www.cloudflare.com/cdn-cgi/trace"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    ports:
+      - "9999:9999"
