@@ -1,11 +1,11 @@
 Types: deb
-URIs: http://mirror.telepoint.bg/debian
+URIs: http://ftp.de.debian.org/debian
 Suites: trixie trixie-updates
 Components: main
 Signed-By: /usr/share/keyrings/debian-archive-keyring.pgp
 
 Types: deb
-URIs: http://ftp.at.debian.org/debian-security
+URIs: http://ftp.de.debian.org/debian-security
 Suites: trixie-security
 Components: main
 Signed-By: /usr/share/keyrings/debian-archive-keyring.pgp
