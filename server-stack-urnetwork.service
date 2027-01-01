@@ -1,5 +1,5 @@
 [Unit]
-Description=Server Stack URnetwork Docker Service
+Description=SOSSS URnetwork Docker Service
 After=network-online.target
 Wants=network-online.target
 
